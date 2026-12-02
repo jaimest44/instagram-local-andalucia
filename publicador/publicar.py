@@ -118,7 +118,9 @@ def pendientes(hoy, publicadas):
 
 
 # Dos publicaciones al dia: (sufijo de la carpeta en cola/, hora de Madrid a partir de la que se publica)
-FRANJAS = [("_manana", dt.time(11, 0)), ("_mediodia", dt.time(14, 0)), ("_tarde", dt.time(18, 0)), ("", None)]  # None = HORA_PUBLICACION (noche)
+FRANJAS = [("_0900", dt.time(9, 0)), ("_manana", dt.time(11, 0)), ("_mediodia", dt.time(14, 0)), ("_tarde", dt.time(18, 0)),
+           ("_1900", dt.time(19, 0)), ("", None)]  # None = HORA_PUBLICACION (noche)
+# _0900 y _1900 (desde el 1/12/2026): los 3 videos semanales de @localandalucia (martes y jueves 19:00, sabado 09:00)
 # _manana: serie de esquemas visuales (martes y viernes); _tarde: videos propios (p. ej. supuestos en dibujos); solo se publica si hay carpeta ese dia
 
 

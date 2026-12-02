@@ -6,7 +6,7 @@ on:
     # lanza cada 20 min en las horas de publicacion (UTC, cubre verano e invierno). publicar.py solo
     # publica la franja que toca y una vez; `concurrency` evita dos a la vez. De madrugada (antes
     # de las 06:00) publica aun el carrusel del dia anterior.
-    - cron: "7,27,47 9-14 * * *"    # 11:00 y 14:00 Madrid
+    - cron: "7,27,47 7-14 * * *"    # 09:00 (desde 1/12/2026), 11:00 y 14:00 Madrid
     - cron: "7,27,47 16-23 * * *"   # 18:00 y 20:30 Madrid
     - cron: "17,47 0-3 * * *"
   workflow_dispatch:

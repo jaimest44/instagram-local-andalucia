@@ -7,6 +7,7 @@
 // tiene `concurrency`), asi que los reintentos no duplican nada.
 //
 // Franjas (hora de Madrid): 11:00 esquemas (mar/vie), 14:00 Reel, 18:00 videos propios, 20:30 carrusel.
+// Desde el 1/12/2026 tambien 09:00 y 19:00 (videos semanales de @localandalucia: martes y jueves 19:00, sabado 09:00).
 //
 // Los crons de Cloudflare van en UTC y España cambia de hora dos veces al año: el cron salta en
 // los minutos 2 y 32 de cada hora y aqui se comprueba la hora real de Madrid.
@@ -17,9 +18,10 @@
 const REPOS = ['jaimest44/instagram-administrativo-local', 'jaimest44/instagram-local-andalucia'];
 const WORKFLOW = 'publicar.yml';
 // primera llamada a la hora de la franja y reintentos despues (HH:MM en Madrid)
-const HORAS = ['11:02', '11:32', '12:32',
+const HORAS = ['09:02', '09:32', '10:32',
+               '11:02', '11:32', '12:32',
                '14:02', '14:32', '15:32',
-               '18:02', '18:32', '19:32',
+               '18:02', '18:32', '19:02', '19:32',
                '20:32', '21:02', '22:02'];
 
 function horaMadrid(fecha) {

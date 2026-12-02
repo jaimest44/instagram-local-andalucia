@@ -1,13 +1,13 @@
 {
  "caso": "",
  "convocatoria": "",
- "duracion_s": 85,
+ "duracion_s": 22,
  "fecha": "2026-12-05",
- "formato": "video_norma",
+ "formato": "video_app",
  "franja": "0900",
- "id": "norma-N47_Habeas_Corpus",
+ "id": "app-patrulla-v4",
  "imagenes": [],
  "reel": "reel.mp4",
- "serie": "Las normas en dibujos",
- "tema": "LO 6/1984 de Habeas Corpus"
+ "serie": "Funciones de la app",
+ "tema": "Patrulla"
 }

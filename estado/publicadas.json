@@ -786,5 +786,19 @@
   "permalink": "https://www.instagram.com/reel/DgfuR9LgEcE/",
   "publicado": "2026-12-03T18:01:01+00:00",
   "tipo": "reel"
+ },
+ "2026-12-05_0900": {
+  "facebook": {
+   "duracion_s": 22.1,
+   "estado": "publicado",
+   "formato": "reel",
+   "post_id": "122124470937507295",
+   "video_id": "1173594391781443"
+  },
+  "id_pregunta": "app-patrulla-v4",
+  "media_id": "18123393845070099",
+  "permalink": "https://www.instagram.com/reel/Dgjzit9qfad/",
+  "publicado": "2026-12-05T08:03:35+00:00",
+  "tipo": "reel"
  }
 }
